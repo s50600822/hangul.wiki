@@ -231,8 +231,11 @@ Nearly all abstract vocabulary (-성/-적/-화/-론) lines up with Sino-Vietname
 
 - **Productive suffixes worth drilling:** 
 的 적 (adjective), 
+
 化 화 (-ize), 
+
 性 성 (-ness), 
+
 論 론 (theory), 
 學 학 (-ology), 
 家 가 (-ist), 
