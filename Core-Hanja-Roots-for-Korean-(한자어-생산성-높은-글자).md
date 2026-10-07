@@ -216,7 +216,34 @@ Columns: **Hanja · Korean 음 · meaning · Sino-Vietnamese / Mandarin / Japane
 
 ## Notes on cognates and traps
 
-- **False friends with Japanese:** 勉強 면강 is not used for "study" (공부 工夫); 大丈夫 대장부 means "great man"; 自分 is not Korean for "self" (자기 自己). 手紙 수지 means toilet paper in Korean (편지 便紙 for a letter).
-- **Same Hanja, different word choice from Vietnamese:** Korean 學生 학생 = Việt học sinh; 電話 전화 = điện thoại; 經濟 경제 = kinh tế; 大學 대학 = đại học. Nearly all abstract vocabulary (-성/-적/-화/-론) lines up with Sino-Vietnamese.
-- **Productive suffixes worth drilling:** 的 적 (adjective), 化 화 (-ize), 性 성 (-ness), 論 론 (theory), 學 학 (-ology), 家 가 (-ist), 者 자 (-er), 力 력 (power), 然 연 (-ly), 敎/學/校/生/會/社 for institutions.
-- **Many pairs differ only by tone for you:** 公 vs 共 (공/공), 市 vs 時 (시/시), 事 vs 士 vs 社 (사). Learn context from compounds, not isolated Hanja.
+- **False friends with Japanese:** 
+勉強 면강 is not used for "study" (공부 工夫); 
+大丈夫 대장부 means "great man"; 
+自分 is not Korean for "self" (자기 自己). 
+手紙 수지 means toilet paper in Korean (편지 便紙 for a letter).
+
+- **Same Hanja, different word choice from Vietnamese:** 
+Korean 學生 학생 = Việt học sinh; 
+電話 전화 = điện thoại; 
+經濟 경제 = kinh tế; 
+大學 대학 = đại học. 
+Nearly all abstract vocabulary (-성/-적/-화/-론) lines up with Sino-Vietnamese.
+
+- **Productive suffixes worth drilling:** 
+的 적 (adjective), 
+化 화 (-ize), 
+性 성 (-ness), 
+論 론 (theory), 
+學 학 (-ology), 
+家 가 (-ist), 
+者 자 (-er), 
+力 력 (power), 
+然 연 (-ly), 
+敎/學/校/生/會/社 for institutions.
+
+- **Many pairs differ only by tone for you:** 
+公 vs 共 (공/공), 
+市 vs 時 (시/시), 
+事 vs 士 vs 社 (사). 
+
+Learn context from compounds, not isolated Hanja.
