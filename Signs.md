@@ -77,4 +77,3 @@ This document provides an extensive list of the most frequent words, suffixes, a
 | **화장실 (化粧室)** | Hwa-jang-sil | Restroom / Toilet | **Sino-Korean** (Hanja: 化粧室) | Literally translates to "makeup room". Ubiquitous directional marker inside commercial structures. |
 | **비상구 (非常口)** | Bi-sang-gu | Emergency Exit | **Sino-Korean** (Hanja: 非常口) | Attached to the green luminescent running-man safety signs across all indoor hallways. |
 | **안내 (案内)** | An-nae | Information / Guide | **Sino-Korean** (Hanja: 案内) | Marks concierge desks, information maps, or reception kiosks. |
-| **CCTV** | See-see-tee-vee | CCTV / Security Camera | **Loanword** (English Acronym) | Displayed on almost every building corner alongside *녹화중*. |
